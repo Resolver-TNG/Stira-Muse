@@ -1,0 +1,12 @@
+Stira-Muse
+
+This project is a platform adaptation of design concepts from:
+
+- StiraCore (https://github.com/Resolver-TNG/StiraCore) — Apache-2.0
+  NeuralState, the stimulus matrix, the attribution policy (ADR 0001),
+  and the NXP Memory Layer design.
+- Stira-KIRO (https://github.com/Resolver-TNG/Stira-KIRO) — Apache-2.0
+  The chapter / current-position / three-layer memory structure.
+
+No code from the Strands-based implementation is included; the
+mechanisms are re-expressed with the target platform's own parts.
